@@ -3,7 +3,7 @@ module postern
 go 1.26.0
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	golang.org/x/crypto v0.58.0
 	modernc.org/sqlite v1.60.1
 )
